@@ -1,0 +1,136 @@
+{
+ "name": "smoke",
+ "world_seed": 20270,
+ "seeds": 2,
+ "eval_counts": {
+  "NQ": 361,
+  "HotpotQA": 741,
+  "TriviaQA": 1131
+ },
+ "extra_labeled_counts": {
+  "NQ": 600,
+  "HotpotQA": 1200,
+  "TriviaQA": 1800
+ },
+ "unlabeled_counts": {
+  "NQ": 1500,
+  "HotpotQA": 1500,
+  "TriviaQA": 1500
+ },
+ "later": {
+  "mix_shift": {
+   "rarity": 0.2,
+   "hop": 0.06
+  },
+  "quality_shift": 0.03
+ },
+ "log": {
+  "days": 4,
+  "windows_per_day": 4,
+  "requests_per_window": 900,
+  "labeled_share": 0.6,
+  "window_loads": [
+   [
+    0.6,
+    1.0
+   ],
+   [
+    0.6,
+    1.0
+   ],
+   [
+    0.6,
+    1.0
+   ],
+   [
+    0.8,
+    1.2
+   ],
+   [
+    0.8,
+    1.2
+   ],
+   [
+    0.8,
+    1.2
+   ],
+   [
+    1.0,
+    1.5
+   ],
+   [
+    1.0,
+    1.5
+   ],
+   [
+    1.5,
+    2.4
+   ]
+  ]
+ },
+ "retrieval_budget_ms": 75.0,
+ "charge_budget_per_1k": 1.2,
+ "gbm": {
+  "trees": 64,
+  "max_depth": 8,
+  "learning_rate": 0.05,
+  "num_leaves": 63,
+  "clf_trees": 40,
+  "n_jobs": 1
+ },
+ "policy": {
+  "hidden": 128,
+  "layers": 2,
+  "lr": 0.0003,
+  "batch_size": 256,
+  "max_epochs": 8,
+  "patience": 3,
+  "trials": 2
+ },
+ "trials": {
+  "heuristic": 8,
+  "supervised": 2,
+  "complexity": 2,
+  "utility": 2,
+  "controller_only": 8
+ },
+ "drift": {
+  "features": "query",
+  "kl_on": 0.15,
+  "kl_off": 0.1,
+  "viol_on": 0.015,
+  "viol_off": 0.01,
+  "window": 2500,
+  "refresh_ms": 4000.0,
+  "dwell_ms": 60000.0
+ },
+ "sensitivity": {
+  "budget60": {
+   "budget_ms": 60.0
+  },
+  "budget90": {
+   "budget_ms": 90.0
+  },
+  "kl0.12": {
+   "kl_on": 0.12
+  },
+  "kl0.18": {
+   "kl_on": 0.18
+  },
+  "trigger1.2": {
+   "viol_on": 0.012
+  },
+  "trigger1.8": {
+   "viol_on": 0.018
+  }
+ },
+ "preroll": 1500,
+ "bootstrap_reps": 500,
+ "drift_window": {
+  "mix_shift": {
+   "rarity": 0.45,
+   "hop": 0.12
+  },
+  "quality_shift": 0.03
+ }
+}

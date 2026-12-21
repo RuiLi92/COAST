@@ -1,0 +1,204 @@
+{
+ "provenance": "published_aggregate: counts and rounded rates transcribed from the manuscript tables; used only as inputs to arithmetic consistency checks, never as artifact outputs",
+ "table09_replay_bins": {
+  "label": "tab:controller_risk_bins",
+  "N": 111640,
+  "vetoes": 12615,
+  "S_max": 4861,
+  "timely_vetoes_lower_bound": 7754,
+  "timely_veto_share_pct": 61.5,
+  "ece": 0.012,
+  "bins": [
+   {
+    "bin": "[0,0.01)",
+    "p_bar": 0.006,
+    "r": 0.008,
+    "n": 42355,
+    "max_slow": 360
+   },
+   {
+    "bin": "[0.01,0.025)",
+    "p_bar": 0.018,
+    "r": 0.022,
+    "n": 29810,
+    "max_slow": 670
+   },
+   {
+    "bin": "[0.025,0.05)",
+    "p_bar": 0.038,
+    "r": 0.047,
+    "n": 20690,
+    "max_slow": 982
+   },
+   {
+    "bin": "[0.05,0.10)",
+    "p_bar": 0.071,
+    "r": 0.106,
+    "n": 12255,
+    "max_slow": 1305
+   },
+   {
+    "bin": "[0.10,1]",
+    "p_bar": 0.149,
+    "r": 0.236,
+    "n": 6530,
+    "max_slow": 1544
+   }
+  ]
+ },
+ "table10_controller_bins": {
+  "label": "tab:controller_bins",
+  "N": 111640,
+  "runs": 5,
+  "requests_per_run": 22328,
+  "rows": [
+   {
+    "name": "Nominal, 1x",
+    "vetoes": {
+     "count": 12615,
+     "pct": "11.3"
+    },
+    "fallback": {
+     "count": 780,
+     "pct": "0.7"
+    },
+    "violations": {
+     "count": 445,
+     "pct": "0.4"
+    }
+   },
+   {
+    "name": "Bursty, 1x",
+    "vetoes": {
+     "count": 19100,
+     "pct": "17.1"
+    },
+    "fallback": {
+     "count": 2345,
+     "pct": "2.1"
+    }
+   },
+   {
+    "name": "Later, 1x",
+    "vetoes": {
+     "count": 15405,
+     "pct": "13.8"
+    },
+    "fallback": {
+     "count": 1565,
+     "pct": "1.4"
+    }
+   },
+   {
+    "name": "Nominal, 1.5x",
+    "vetoes": {
+     "count": 16635,
+     "pct": "14.9"
+    },
+    "fallback": {
+     "count": 1230,
+     "pct": "1.1"
+    }
+   },
+   {
+    "name": "Nominal, 2x",
+    "vetoes": {
+     "count": 20990,
+     "pct": "18.8"
+    },
+    "fallback": {
+     "count": 2680,
+     "pct": "2.4"
+    }
+   }
+  ]
+ },
+ "table21_stackb_320": {
+  "label": "tab:stackb_320",
+  "N": 111640,
+  "runs": 5,
+  "requests_per_run": 22328,
+  "violation_reduction": 1418,
+  "rows": [
+   {
+    "name": "Dense+RR",
+    "violations": {
+     "count": 20545,
+     "pct": "18.4"
+    }
+   },
+   {
+    "name": "Cascade+RR",
+    "violations": {
+     "count": 15855,
+     "pct": "14.2"
+    }
+   },
+   {
+    "name": "Best Static 25",
+    "violations": {
+     "count": 5805,
+     "pct": "5.2"
+    }
+   },
+   {
+    "name": "HeuristicGate",
+    "violations": {
+     "count": 3350,
+     "pct": "3.0"
+    }
+   },
+   {
+    "name": "SupervisedRoute",
+    "violations": {
+     "count": 2570,
+     "pct": "2.3"
+    }
+   },
+   {
+    "name": "SupportDR",
+    "violations": {
+     "count": 2345,
+     "pct": "2.1"
+    }
+   },
+   {
+    "name": "SupportDR+Ctrl",
+    "violations": {
+     "count": 927,
+     "pct": "0.83"
+    }
+   },
+   {
+    "name": "COAST w/o controller",
+    "violations": {
+     "count": 4580,
+     "pct": "4.1"
+    }
+   },
+   {
+    "name": "COAST",
+    "violations": {
+     "count": 760,
+     "pct": "0.68"
+    }
+   }
+  ],
+  "text_rates": [
+   {
+    "name": "SupportDR",
+    "violations": {
+     "count": 2345,
+     "pct": "2.10"
+    }
+   },
+   {
+    "name": "SupportDR+Ctrl",
+    "violations": {
+     "count": 927,
+     "pct": "0.83"
+    }
+   }
+  ]
+ }
+}
